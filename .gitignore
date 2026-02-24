@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Cache Spotify OAuth
+.cache
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
